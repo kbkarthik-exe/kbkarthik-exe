@@ -18,6 +18,15 @@ I enjoy learning new technologies, solving real-world problems, and turning idea
 
 ## 🛠️ Projects
 
+##🎓 Takshashila Grievance Portal
+
+A web-based grievance management platform designed to simplify the process of submitting and managing institutional complaints.
+
+Role-based user experience
+
+Student and administrator workflows
+
+Deployed using Vercel
 ### 🌍 PolarHub
 A polar science knowledge platform concept focused on connecting research, expeditions, scientific datasets, and educational resources through an immersive digital experience.
 
@@ -36,11 +45,18 @@ A polar science knowledge platform concept focused on connecting research, exped
 - Explore emerging technologies and innovative solutions.
 
 ## 🤝 Connect With Me
-- **LinkedIn:** https://www.linkedin.com/in/k-b-karthik-4886a538b?utm_source=share_via&utm_content=profile&utm_medium=member_android
+# K.B.Karthik
 
+- GitHub: https://github.com/kbkarthik-exe
+- LinkedIn: https://www.linkedin.com/in/k-b-karthik-exe
+- DEV Community: https://dev.to/kbkarthikexe
+- X: https://x.com/kbkarthikexe
+- Portfolio: https://focusflow-sigma-plum.vercel.app
 ---
 
 ⭐ *Always learning, always building, always improving.*
+"Don't just learn technologies. Build something with them."
+
 
 **K.B. Karthik | Developer | Python | JavaScript | Web Development**
 <!--
